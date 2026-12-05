@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ayan Sen — Developer | Python, AI &amp; Automation</title>
+    <meta
+      name="description"
+      content="Personal developer portfolio of Ayan Sen. Exploring Python development, local AI and RAG workflows, web architecture with Django, and software automation."
+    />
+    <meta name="author" content="Ayan Sen" />
+    <meta name="theme-color" content="#0d0f12" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ayan Sen — Developer | Python, AI &amp; Automation" />
+    <meta
+      property="og:description"
+      content="Personal developer portfolio of Ayan Sen. Building with Python, exploring AI systems, and documenting hands-on software projects."
+    />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Ayan Sen — Developer | Python, AI &amp; Automation" />
+    <meta
+      name="twitter:description"
+      content="Personal developer portfolio of Ayan Sen. Building with Python, exploring AI systems, and documenting hands-on software projects."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    />
+
+    <script>
+      (function () {
+        try {
+          var key = 'ayan-portfolio-theme';
+          var stored = window.localStorage.getItem(key);
+          var theme =
+            stored === 'dark' || stored === 'light'
+              ? stored
+              : window.matchMedia &&
+                  window.matchMedia('(prefers-color-scheme: light)').matches
+                ? 'light'
+                : 'dark';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (_err) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
